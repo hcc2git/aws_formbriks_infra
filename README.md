@@ -61,19 +61,19 @@ Execution Order
 To respect resource dependencies, deploy in this specific order:
 Bash
 
-# 1. Setup Network
+1. Setup Network
 cd layers/01-networking && terraform apply
 
-# 2. Setup Compute
+2. Setup Compute
 cd ../02-compute-cluster && terraform apply
 
-# 3. Setup Databases
+3. Setup Databases
 cd ../03-data-tier && terraform apply
 
-# 4. Deploy Application
+4. Deploy Application
 cd ../04-formbricks-app && terraform apply
 
-# 5. Deploy Event Engine
+5. Deploy Event Engine
 cd ../05-event-engine && terraform apply
 
 🛡️ Security & Challenges
