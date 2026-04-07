@@ -1,0 +1,17 @@
+# Terraform local state and plugins
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+
+# Sensitive files
+.env
+.aws/
+credentials.tfris
+*.pem
+
+# OS/IDE files
+.DS_Store
+.vscode/
+.idea/
